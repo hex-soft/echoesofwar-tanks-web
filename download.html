@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta
+        name="description"
+        data-i18n="meta.download.description"
+        data-i18n-attr="content"
+        content="Track the mobile release state of Echoes of War: Tanks and review Android and iPhone support targets."
+    >
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Orbitron:wght@500;700;800&family=Material+Symbols+Outlined"
+        rel="stylesheet"
+    >
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" type="image/png" href="img/logo.png">
+    <title data-i18n="meta.download.title">Release · Echoes of War: Tanks</title>
+</head>
+<body>
+    <aside id="sidebar" class="sidebar">
+        <div class="inner">
+            <header class="sidebar-header">
+                <a
+                    class="brand"
+                    href="index.html"
+                    data-i18n="brand.homeAria"
+                    data-i18n-attr="aria-label"
+                    aria-label="Echoes of War: Tanks home"
+                >
+                    <img class="brand-mark" src="img/logo.png" alt="Echoes of War: Tanks logo">
+                    <div class="brand-copy">
+                        <strong data-i18n="brand.name">Echoes of War: Tanks</strong>
+                        <span data-i18n="brand.company">Vector · Ukraine</span>
+                    </div>
+                </a>
+                <button
+                    id="burger"
+                    class="sidebar-burger"
+                    type="button"
+                    data-i18n="nav.toggle"
+                    data-i18n-attr="aria-label"
+                    aria-label="Toggle navigation"
+                    aria-controls="sidebar-nav"
+                    aria-expanded="false"
+                >
+                    <span id="burgerIcon" class="material-symbols-outlined">menu</span>
+                </button>
+            </header>
+
+            <nav id="sidebar-nav" aria-label="Primary">
+                <a class="nav-link" data-href="index.html" href="index.html">
+                    <span class="material-symbols-outlined">home</span>
+                    <span data-i18n="nav.home">Home</span>
+                </a>
+                <a class="nav-link" data-href="info.html" href="info.html">
+                    <span class="material-symbols-outlined">sports_esports</span>
+                    <span data-i18n="nav.info">Game Info</span>
+                </a>
+                <a class="nav-link" data-href="download.html" href="download.html">
+                    <span class="material-symbols-outlined">download</span>
+                    <span data-i18n="nav.download">Release</span>
+                </a>
+                <a class="nav-link" data-href="about.html" href="about.html">
+                    <span class="material-symbols-outlined">group</span>
+                    <span data-i18n="nav.about">About Vector</span>
+                </a>
+
+            </nav>
+        </div>
+    </aside>
+
+    <main class="page-shell">
+        <section class="page-header">
+            <p class="eyebrow" data-i18n="download.header.eyebrow">Mobile release</p>
+            <h1 class="page-title" data-i18n="download.header.title">Follow the Echoes of War: Tanks launch</h1>
+            <p class="page-intro" data-i18n="download.header.intro">
+                This page now describes the mobile release state clearly for players waiting on Google Play and the App Store.
+            </p>
+        </section>
+
+        <section class="content-grid two-columns">
+            <article class="download-card accent-card">
+                <span class="material-symbols-outlined feature-icon">phone_iphone</span>
+                <p class="section-kicker" data-i18n="download.card.label">App stores</p>
+                <h2 data-i18n="download.card.title">Version 1.0.4 mobile preview</h2>
+                <p data-i18n="download.card.text">
+                    Public Google Play and App Store pages are not bundled in this repository yet, so the launch button stays disabled until distribution links are ready.
+                </p>
+                <button class="download-btn" type="button" disabled aria-disabled="true" data-i18n="download.card.button">
+                    Mobile release coming soon
+                </button>
+            </article>
+
+            <article class="section-card">
+                <p class="section-kicker" data-i18n="download.checklist.kicker">What is ready</p>
+                <h2 data-i18n="download.checklist.title">Current launch checklist</h2>
+                <ul class="feature-list">
+                    <li data-i18n="download.checklist.item1">Responsive multilingual website</li>
+                    <li data-i18n="download.checklist.item2">Vector company branding across pages</li>
+                    <li data-i18n="download.checklist.item3">Mobile-first game positioning and messaging</li>
+                    <li data-i18n="download.checklist.item4">Persistent language switcher for visitors</li>
+                </ul>
+            </article>
+        </section>
+
+        <section class="requirements-grid">
+            <article class="section-card">
+                <p class="section-kicker" data-i18n="download.android.kicker">Android target</p>
+                <h2 data-i18n="download.android.title">Recommended support</h2>
+                <ul class="feature-list">
+                    <li data-i18n="download.android.item1">Android 10 or newer</li>
+                    <li data-i18n="download.android.item2">6 GB RAM for stable large fights</li>
+                    <li data-i18n="download.android.item3">Mid-range gaming GPU or better</li>
+                    <li data-i18n="download.android.item4">Reliable Wi-Fi or 5G connection</li>
+                </ul>
+            </article>
+
+            <article class="section-card">
+                <p class="section-kicker" data-i18n="download.ios.kicker">iPhone and iPad</p>
+                <h2 data-i18n="download.ios.title">Recommended support</h2>
+                <ul class="feature-list">
+                    <li data-i18n="download.ios.item1">iOS 16 or newer</li>
+                    <li data-i18n="download.ios.item2">Apple A14 chip class or better</li>
+                    <li data-i18n="download.ios.item3">At least 4 GB free storage</li>
+                    <li data-i18n="download.ios.item4">Stable online connection for PvP</li>
+                </ul>
+            </article>
+        </section>
+    </main>
+
+    <div class="language-nav language-nav-floating">
+        <button
+            id="languageMenuButton"
+            class="language-trigger"
+            type="button"
+            aria-haspopup="true"
+            aria-expanded="false"
+            data-i18n="language.selectAria"
+            data-i18n-attr="aria-label"
+            aria-label="Select language"
+        >
+            <span class="material-symbols-outlined">translate</span>
+            <span class="language-trigger-copy">
+                <span class="language-trigger-label" data-i18n="language.label">Language</span>
+                <span id="currentLanguageLabel" class="language-trigger-value">English</span>
+            </span>
+            <span class="material-symbols-outlined language-chevron">expand_more</span>
+        </button>
+
+        <div id="languageMenu" class="language-menu" role="menu">
+            <button class="language-option" type="button" data-language="en" role="menuitemradio" aria-checked="false">English</button>
+            <button class="language-option" type="button" data-language="uk" role="menuitemradio" aria-checked="false">Українська</button>
+            <button class="language-option" type="button" data-language="pl" role="menuitemradio" aria-checked="false">Polski</button>
+            <button class="language-option" type="button" data-language="zh" role="menuitemradio" aria-checked="false">中文</button>
+            <button class="language-option" type="button" data-language="de" role="menuitemradio" aria-checked="false">Deutsch</button>
+        </div>
+    </div>
+
+    <script src="translations-en.js"></script>
+    <script src="translations-uk.js"></script>
+    <script src="translations-pl.js"></script>
+    <script src="translations-zh.js"></script>
+    <script src="translations-de.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>

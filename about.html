@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta
+        name="description"
+        data-i18n="meta.about.description"
+        data-i18n-attr="content"
+        content="Meet Vector, the company from Ukraine behind Echoes of War: Tanks, and see the values shaping the mobile game."
+    >
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Orbitron:wght@500;700;800&family=Material+Symbols+Outlined"
+        rel="stylesheet"
+    >
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" type="image/png" href="img/logo.png">
+    <title data-i18n="meta.about.title">About Vector · Echoes of War: Tanks</title>
+</head>
+<body>
+    <aside id="sidebar" class="sidebar">
+        <div class="inner">
+            <header class="sidebar-header">
+                <a
+                    class="brand"
+                    href="index.html"
+                    data-i18n="brand.homeAria"
+                    data-i18n-attr="aria-label"
+                    aria-label="Echoes of War: Tanks home"
+                >
+                    <img class="brand-mark" src="img/logo.png" alt="Echoes of War: Tanks logo">
+                    <div class="brand-copy">
+                        <strong data-i18n="brand.name">Echoes of War: Tanks</strong>
+                        <span data-i18n="brand.company">Vector · Ukraine</span>
+                    </div>
+                </a>
+                <button
+                    id="burger"
+                    class="sidebar-burger"
+                    type="button"
+                    data-i18n="nav.toggle"
+                    data-i18n-attr="aria-label"
+                    aria-label="Toggle navigation"
+                    aria-controls="sidebar-nav"
+                    aria-expanded="false"
+                >
+                    <span id="burgerIcon" class="material-symbols-outlined">menu</span>
+                </button>
+            </header>
+
+            <nav id="sidebar-nav" aria-label="Primary">
+                <a class="nav-link" data-href="index.html" href="index.html">
+                    <span class="material-symbols-outlined">home</span>
+                    <span data-i18n="nav.home">Home</span>
+                </a>
+                <a class="nav-link" data-href="info.html" href="info.html">
+                    <span class="material-symbols-outlined">sports_esports</span>
+                    <span data-i18n="nav.info">Game Info</span>
+                </a>
+                <a class="nav-link" data-href="download.html" href="download.html">
+                    <span class="material-symbols-outlined">download</span>
+                    <span data-i18n="nav.download">Release</span>
+                </a>
+                <a class="nav-link" data-href="about.html" href="about.html">
+                    <span class="material-symbols-outlined">group</span>
+                    <span data-i18n="nav.about">About Vector</span>
+                </a>
+
+            </nav>
+        </div>
+    </aside>
+
+    <main class="page-shell">
+        <section class="page-header">
+            <p class="eyebrow" data-i18n="about.header.eyebrow">Vector company</p>
+            <h1 class="page-title" data-i18n="about.header.title">Vector is building Echoes of War: Tanks in Ukraine</h1>
+            <p class="page-intro" data-i18n="about.header.intro">
+                This project represents a Ukrainian team making a focused mobile combat game with a strong competitive identity.
+            </p>
+        </section>
+
+        <section class="content-grid two-columns">
+            <article class="section-card">
+                <p class="section-kicker" data-i18n="about.company.kicker">Who we are</p>
+                <h2 data-i18n="about.company.title">Vector</h2>
+                <p data-i18n="about.company.text">
+                    Vector is a company from Ukraine building Echoes of War: Tanks for mobile players who want fast armored action and team-based competition.
+                </p>
+            </article>
+
+            <article class="section-card accent-card">
+                <p class="section-kicker" data-i18n="about.valuesFocus.kicker">What we care about</p>
+                <h2 data-i18n="about.valuesFocus.title">Strong mobile PvP with a clear studio voice</h2>
+                <p data-i18n="about.valuesFocus.text">
+                    We want every page and every match to feel deliberate, readable, and worthy of an international audience.
+                </p>
+            </article>
+        </section>
+
+        <section class="values-grid">
+            <article class="section-card">
+                <p class="section-kicker" data-i18n="about.pillar1.kicker">Pillar 01</p>
+                <h2 data-i18n="about.pillar1.title">Fast mobile clarity</h2>
+                <p data-i18n="about.pillar1.text">Controls, HUD, and effects should stay understandable during pressure on smaller screens.</p>
+            </article>
+
+            <article class="section-card">
+                <p class="section-kicker" data-i18n="about.pillar2.kicker">Pillar 02</p>
+                <h2 data-i18n="about.pillar2.title">Competitive teamwork</h2>
+                <p data-i18n="about.pillar2.text">Great calls, squad timing, and coordinated pushes should feel as powerful as raw damage.</p>
+            </article>
+
+            <article class="section-card">
+                <p class="section-kicker" data-i18n="about.pillar3.kicker">Pillar 03</p>
+                <h2 data-i18n="about.pillar3.title">Ukrainian craft</h2>
+                <p data-i18n="about.pillar3.text">Vector wants the project to carry a distinct Ukrainian identity with confident global presentation.</p>
+            </article>
+        </section>
+    </main>
+
+    <div class="language-nav language-nav-floating">
+        <button
+            id="languageMenuButton"
+            class="language-trigger"
+            type="button"
+            aria-haspopup="true"
+            aria-expanded="false"
+            data-i18n="language.selectAria"
+            data-i18n-attr="aria-label"
+            aria-label="Select language"
+        >
+            <span class="material-symbols-outlined">translate</span>
+            <span class="language-trigger-copy">
+                <span class="language-trigger-label" data-i18n="language.label">Language</span>
+                <span id="currentLanguageLabel" class="language-trigger-value">English</span>
+            </span>
+            <span class="material-symbols-outlined language-chevron">expand_more</span>
+        </button>
+
+        <div id="languageMenu" class="language-menu" role="menu">
+            <button class="language-option" type="button" data-language="en" role="menuitemradio" aria-checked="false">English</button>
+            <button class="language-option" type="button" data-language="uk" role="menuitemradio" aria-checked="false">Українська</button>
+            <button class="language-option" type="button" data-language="pl" role="menuitemradio" aria-checked="false">Polski</button>
+            <button class="language-option" type="button" data-language="zh" role="menuitemradio" aria-checked="false">中文</button>
+            <button class="language-option" type="button" data-language="de" role="menuitemradio" aria-checked="false">Deutsch</button>
+        </div>
+    </div>
+
+    <script src="translations-en.js"></script>
+    <script src="translations-uk.js"></script>
+    <script src="translations-pl.js"></script>
+    <script src="translations-zh.js"></script>
+    <script src="translations-de.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>

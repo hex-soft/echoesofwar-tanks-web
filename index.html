@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta
+        name="description"
+        data-i18n="meta.home.description"
+        data-i18n-attr="content"
+        content="Echoes of War: Tanks is a mobile tank action game from Vector, a Ukrainian company, built for fast PvP battles on iOS and Android."
+    >
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Orbitron:wght@500;700;800&family=Material+Symbols+Outlined"
+        rel="stylesheet"
+    >
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" type="image/png" href="img/logo.png">
+    <title data-i18n="meta.home.title">Home · Echoes of War: Tanks</title>
+</head>
+<body class="home-page">
+    <aside id="sidebar" class="sidebar">
+        <div class="inner">
+            <header class="sidebar-header">
+                <a
+                    class="brand"
+                    href="index.html"
+                    data-i18n="brand.homeAria"
+                    data-i18n-attr="aria-label"
+                    aria-label="Echoes of War: Tanks home"
+                >
+                    <img class="brand-mark" src="img/logo.png" alt="Echoes of War: Tanks logo">
+                    <div class="brand-copy">
+                        <strong data-i18n="brand.name">Echoes of War: Tanks</strong>
+                        <span data-i18n="brand.company">Vector · Ukraine</span>
+                    </div>
+                </a>
+                <button
+                    id="burger"
+                    class="sidebar-burger"
+                    type="button"
+                    data-i18n="nav.toggle"
+                    data-i18n-attr="aria-label"
+                    aria-label="Toggle navigation"
+                    aria-controls="sidebar-nav"
+                    aria-expanded="false"
+                >
+                    <span id="burgerIcon" class="material-symbols-outlined">menu</span>
+                </button>
+            </header>
+
+            <nav id="sidebar-nav" aria-label="Primary">
+                <a class="nav-link" data-href="index.html" href="index.html">
+                    <span class="material-symbols-outlined">home</span>
+                    <span data-i18n="nav.home">Home</span>
+                </a>
+                <a class="nav-link" data-href="info.html" href="info.html">
+                    <span class="material-symbols-outlined">sports_esports</span>
+                    <span data-i18n="nav.info">Game Info</span>
+                </a>
+                <a class="nav-link" data-href="download.html" href="download.html">
+                    <span class="material-symbols-outlined">download</span>
+                    <span data-i18n="nav.download">Release</span>
+                </a>
+                <a class="nav-link" data-href="about.html" href="about.html">
+                    <span class="material-symbols-outlined">group</span>
+                    <span data-i18n="nav.about">About Vector</span>
+                </a>
+
+            </nav>
+        </div>
+    </aside>
+
+    <main class="page-shell">
+        <section class="hero-panel">
+            <div class="hero-copy">
+                <p class="eyebrow" data-i18n="home.hero.eyebrow">Mobile tank action</p>
+                <h1 class="hero-title" data-i18n="home.hero.title">Lead touch-first armored battles anywhere.</h1>
+                <p class="hero-text" data-i18n="home.hero.text">
+                    Echoes of War: Tanks is a competitive mobile game from Vector, a Ukrainian company,
+                    designed for quick PvP clashes, readable controls, and cinematic armor combat on phones and tablets.
+                </p>
+
+                <div class="hero-actions">
+                    <a class="primary-btn" href="download.html" data-i18n="home.hero.primary">View Release Plan</a>
+                    <a class="secondary-btn" href="info.html" data-i18n="home.hero.secondary">See Gameplay</a>
+                </div>
+
+                <div class="hero-stats" aria-label="Project highlights">
+                    <article class="stat-card">
+                        <span class="stat-value" data-i18n="home.stats.platform.value">iOS + Android</span>
+                        <span class="stat-label" data-i18n="home.stats.platform.label">Built for mobile devices first</span>
+                    </article>
+                    <article class="stat-card">
+                        <span class="stat-value" data-i18n="home.stats.match.value">5 min</span>
+                        <span class="stat-label" data-i18n="home.stats.match.label">Fast PvP sessions for daily play</span>
+                    </article>
+                    <article class="stat-card">
+                        <span class="stat-value" data-i18n="home.stats.clan.value">Squads</span>
+                        <span class="stat-label" data-i18n="home.stats.clan.label">Team coordination with friends and clans</span>
+                    </article>
+                </div>
+            </div>
+
+            <div class="hero-highlight">
+                <div class="signal-card">
+                    <p class="signal-label" data-i18n="home.signal.label">Featured mode</p>
+                    <h2 data-i18n="home.signal.title">Steel Arena</h2>
+                    <p data-i18n="home.signal.text">
+                        Drop into a compact war zone, hold fuel points, and outplay enemy armor with quick rotations and clean touch controls.
+                    </p>
+                    <ul class="feature-list">
+                        <li data-i18n="home.signal.feature1">Short matches with immediate action</li>
+                        <li data-i18n="home.signal.feature2">Touch-optimized aiming and movement</li>
+                        <li data-i18n="home.signal.feature3">Ranked pressure with squad play</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <section class="content-grid" aria-label="Core features">
+            <article class="section-card">
+                <p class="section-kicker" data-i18n="home.cards.controls.kicker">Touch controls</p>
+                <h2 data-i18n="home.cards.controls.title">Armor combat that feels clear on mobile screens.</h2>
+                <p data-i18n="home.cards.controls.text">
+                    Movement, aiming, and ability timing are tuned so players can react quickly without losing battlefield readability.
+                </p>
+            </article>
+
+            <article class="section-card">
+                <p class="section-kicker" data-i18n="home.cards.sessions.kicker">Short sessions</p>
+                <h2 data-i18n="home.cards.sessions.title">Matches are paced for mobile habits, not desktop marathons.</h2>
+                <p data-i18n="home.cards.sessions.text">
+                    Echoes of War: Tanks is built for repeatable sessions that feel meaningful whether you have five minutes or a longer team run.
+                </p>
+            </article>
+
+            <article class="section-card accent-card">
+                <p class="section-kicker" data-i18n="home.cards.presentation.kicker">Vector identity</p>
+                <h2 data-i18n="home.cards.presentation.title">A Ukrainian studio voice with a sharper multilingual web presence.</h2>
+                <p data-i18n="home.cards.presentation.text">
+                    The site now reflects Vector, the mobile focus of the game, and a built-in translator for international audiences.
+                </p>
+            </article>
+        </section>
+    </main>
+
+    <div class="language-nav language-nav-floating">
+        <button
+            id="languageMenuButton"
+            class="language-trigger"
+            type="button"
+            aria-haspopup="true"
+            aria-expanded="false"
+            data-i18n="language.selectAria"
+            data-i18n-attr="aria-label"
+            aria-label="Select language"
+        >
+            <span class="material-symbols-outlined">translate</span>
+            <span class="language-trigger-copy">
+                <span class="language-trigger-label" data-i18n="language.label">Language</span>
+                <span id="currentLanguageLabel" class="language-trigger-value">English</span>
+            </span>
+            <span class="material-symbols-outlined language-chevron">expand_more</span>
+        </button>
+
+        <div id="languageMenu" class="language-menu" role="menu">
+            <button class="language-option" type="button" data-language="en" role="menuitemradio" aria-checked="false">English</button>
+            <button class="language-option" type="button" data-language="uk" role="menuitemradio" aria-checked="false">Українська</button>
+            <button class="language-option" type="button" data-language="pl" role="menuitemradio" aria-checked="false">Polski</button>
+            <button class="language-option" type="button" data-language="zh" role="menuitemradio" aria-checked="false">中文</button>
+            <button class="language-option" type="button" data-language="de" role="menuitemradio" aria-checked="false">Deutsch</button>
+        </div>
+    </div>
+
+    <script src="translations-en.js"></script>
+    <script src="translations-uk.js"></script>
+    <script src="translations-pl.js"></script>
+    <script src="translations-zh.js"></script>
+    <script src="translations-de.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta
+        name="description"
+        data-i18n="meta.info.description"
+        data-i18n-attr="content"
+        content="Learn how Echoes of War: Tanks delivers mobile gameplay through touch controls, short sessions, upgrades, and team tactics."
+    >
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Orbitron:wght@500;700;800&family=Material+Symbols+Outlined"
+        rel="stylesheet"
+    >
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" type="image/png" href="img/logo.png">
+    <title data-i18n="meta.info.title">Game Info · Echoes of War: Tanks</title>
+</head>
+<body>
+    <aside id="sidebar" class="sidebar">
+        <div class="inner">
+            <header class="sidebar-header">
+                <a
+                    class="brand"
+                    href="index.html"
+                    data-i18n="brand.homeAria"
+                    data-i18n-attr="aria-label"
+                    aria-label="Echoes of War: Tanks home"
+                >
+                    <img class="brand-mark" src="img/logo.png" alt="Echoes of War: Tanks logo">
+                    <div class="brand-copy">
+                        <strong data-i18n="brand.name">Echoes of War: Tanks</strong>
+                        <span data-i18n="brand.company">Vector · Ukraine</span>
+                    </div>
+                </a>
+                <button
+                    id="burger"
+                    class="sidebar-burger"
+                    type="button"
+                    data-i18n="nav.toggle"
+                    data-i18n-attr="aria-label"
+                    aria-label="Toggle navigation"
+                    aria-controls="sidebar-nav"
+                    aria-expanded="false"
+                >
+                    <span id="burgerIcon" class="material-symbols-outlined">menu</span>
+                </button>
+            </header>
+
+            <nav id="sidebar-nav" aria-label="Primary">
+                <a class="nav-link" data-href="index.html" href="index.html">
+                    <span class="material-symbols-outlined">home</span>
+                    <span data-i18n="nav.home">Home</span>
+                </a>
+                <a class="nav-link" data-href="info.html" href="info.html">
+                    <span class="material-symbols-outlined">sports_esports</span>
+                    <span data-i18n="nav.info">Game Info</span>
+                </a>
+                <a class="nav-link" data-href="download.html" href="download.html">
+                    <span class="material-symbols-outlined">download</span>
+                    <span data-i18n="nav.download">Release</span>
+                </a>
+                <a class="nav-link" data-href="about.html" href="about.html">
+                    <span class="material-symbols-outlined">group</span>
+                    <span data-i18n="nav.about">About Vector</span>
+                </a>
+
+            </nav>
+        </div>
+    </aside>
+
+    <main class="page-shell">
+        <section class="page-header">
+            <p class="eyebrow" data-i18n="info.header.eyebrow">Game systems</p>
+            <h1 class="page-title" data-i18n="info.header.title">Built for mobile tank battles</h1>
+            <p class="page-intro" data-i18n="info.header.intro">
+                Echoes of War: Tanks focuses on quick entry, clean touch handling, and team pressure that still feels tactical on small screens.
+            </p>
+        </section>
+
+        <section class="content-grid two-columns">
+            <article class="section-card">
+                <p class="section-kicker" data-i18n="info.cards.controls.kicker">Touch handling</p>
+                <h2 data-i18n="info.cards.controls.title">Controls are readable with thumbs, not a keyboard.</h2>
+                <p data-i18n="info.cards.controls.text">
+                    Driving, turret aim, firing, and ability buttons are arranged for fast muscle memory during live mobile matches.
+                </p>
+            </article>
+
+            <article class="section-card">
+                <p class="section-kicker" data-i18n="info.cards.progress.kicker">Progression</p>
+                <h2 data-i18n="info.cards.progress.title">Upgrade loops stay meaningful between short sessions.</h2>
+                <p data-i18n="info.cards.progress.text">
+                    Players unlock tanks, tune loadouts, and improve crew roles without needing hour-long grinds every time they log in.
+                </p>
+            </article>
+
+            <article class="section-card">
+                <p class="section-kicker" data-i18n="info.cards.social.kicker">Team play</p>
+                <h2 data-i18n="info.cards.social.title">Squads and clans shape the strongest plays.</h2>
+                <p data-i18n="info.cards.social.text">
+                    Coordinated pushes, target focus, and map timing are designed to matter even in compact mobile battle maps.
+                </p>
+            </article>
+
+            <article class="section-card accent-card">
+                <p class="section-kicker" data-i18n="info.cards.performance.kicker">Performance</p>
+                <h2 data-i18n="info.cards.performance.title">The battlefield stays dramatic without becoming noisy.</h2>
+                <p data-i18n="info.cards.performance.text">
+                    Effects, impacts, and UI feedback are tuned to keep action exciting while preserving clarity on phones and tablets.
+                </p>
+            </article>
+        </section>
+
+        <section class="timeline-card">
+            <p class="section-kicker" data-i18n="info.timeline.kicker">Session flow</p>
+            <h2 data-i18n="info.timeline.title">From tap to victory screen</h2>
+            <div class="timeline">
+                <div class="timeline-item">
+                    <span class="timeline-step">01</span>
+                    <div>
+                        <h3 data-i18n="info.timeline.one.title">Queue fast</h3>
+                        <p data-i18n="info.timeline.one.text">Join a match quickly, choose your tank role, and enter a mobile-sized battlefield without long setup.</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <span class="timeline-step">02</span>
+                    <div>
+                        <h3 data-i18n="info.timeline.two.title">Fight clean</h3>
+                        <p data-i18n="info.timeline.two.text">Push lanes, secure control points, and coordinate with teammates through compact but readable combat spaces.</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <span class="timeline-step">03</span>
+                    <div>
+                        <h3 data-i18n="info.timeline.three.title">Grow stronger</h3>
+                        <p data-i18n="info.timeline.three.text">Use rewards to upgrade tanks, refine your build, and jump back into the next session with purpose.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <div class="language-nav language-nav-floating">
+        <button
+            id="languageMenuButton"
+            class="language-trigger"
+            type="button"
+            aria-haspopup="true"
+            aria-expanded="false"
+            data-i18n="language.selectAria"
+            data-i18n-attr="aria-label"
+            aria-label="Select language"
+        >
+            <span class="material-symbols-outlined">translate</span>
+            <span class="language-trigger-copy">
+                <span class="language-trigger-label" data-i18n="language.label">Language</span>
+                <span id="currentLanguageLabel" class="language-trigger-value">English</span>
+            </span>
+            <span class="material-symbols-outlined language-chevron">expand_more</span>
+        </button>
+
+        <div id="languageMenu" class="language-menu" role="menu">
+            <button class="language-option" type="button" data-language="en" role="menuitemradio" aria-checked="false">English</button>
+            <button class="language-option" type="button" data-language="uk" role="menuitemradio" aria-checked="false">Українська</button>
+            <button class="language-option" type="button" data-language="pl" role="menuitemradio" aria-checked="false">Polski</button>
+            <button class="language-option" type="button" data-language="zh" role="menuitemradio" aria-checked="false">中文</button>
+            <button class="language-option" type="button" data-language="de" role="menuitemradio" aria-checked="false">Deutsch</button>
+        </div>
+    </div>
+
+    <script src="translations-en.js"></script>
+    <script src="translations-uk.js"></script>
+    <script src="translations-pl.js"></script>
+    <script src="translations-zh.js"></script>
+    <script src="translations-de.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
